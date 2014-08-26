@@ -30,6 +30,6 @@
 
 **Round brackets**: ( ). Synonymous with parentheses.
 
-**Single type**: Any type which is not defined as a collection of other types. Actors, classes data types, traits and structural types are all single types. Opposite of a compound type.
+**Single type**: Any type which is not defined as a collection of other types. Actors, classes, data types, traits and structural types are all single types. Opposite of a compound type.
 
 **Square brackets**: [ ]
