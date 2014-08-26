@@ -33,3 +33,5 @@
 **Single type**: Any type which is not defined as a collection of other types. Actors, classes, data types, traits and structural types are all single types. Opposite of a compound type.
 
 **Square brackets**: [ ]
+
+**Trait clash**: A trait clashes with another type if it contains a method with the same name, but incompatible signature as a method in the other type. A clashing trait is incompatible with the other type. Traits can clash with actors, classes, data types, intersections, structural types and other traits.
