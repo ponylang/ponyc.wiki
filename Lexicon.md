@@ -2,6 +2,10 @@
 
 **Brackets**: This term is ambiguous. In the UK it usually means ( ) in the US is usually means [ ]. It should therefore be avoided for use for either of these. Can be used as a general term for any unspecified grouping punctuation, including { }.
 
+**Compatible type**: Two types are compatible if there can be any single object which is an instance of both types. Note that a suitable type for the single object does not have to have been defined, as long as it could be. For example, any two traits are compatible because a class could be defined that provides both of them, even if such a class has not been defined. Conversely, no two classes can ever be compatible because no object can be an instance of both.
+
+**Compound type**: A type combining multiple other types, ie union, intersection and tuple. Opposite of a single type.
+
 **Concrete type**: An actor, class or data type.
 
 **Curly brackets**: { }. Synonymous with braces.
@@ -11,6 +15,8 @@
 **Default method body**: Method body defined in a trait and optionally used by concrete types.
 
 **Entity**: Top level definition within a file, ie alias, trait, actor, class, data type.
+
+**Explicit type**: An actor, class or data type.
 
 **Member**: Method or field.
 
@@ -23,5 +29,7 @@
 **Provide**: An entity's usage of traits and the methods they contain. Equivalent to implements or inherits from.
 
 **Round brackets**: ( ). Synonymous with parentheses.
+
+**Single type**: Any type which is not defined as a collection of other types. Actors, classes data types, traits and structural types are all single types. Opposite of a compound type.
 
 **Square brackets**: [ ]
