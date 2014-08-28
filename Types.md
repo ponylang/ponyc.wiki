@@ -28,7 +28,7 @@ Objects may also be created directly using an object literal. Such an object is 
 
 Object literals are syntactic sugar provided to allow more compact code. Creating an object literal is exactly the same as writing a new class with a new name, instantiating that class in exactly one place in the code and never referring to that class name anywhere else.
 
-## Descriptive types
+## Interfaces
 
 TODO: Trait and structrual. Leave this until I've worked out what the difference is.
 
