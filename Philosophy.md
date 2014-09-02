@@ -32,7 +32,7 @@
 
 * Allowing the programmer to omit some things from the code (default arguments, type inference, etc) is fine, but fully specifying should always be allowed.
 
-* No unambiguity. The programmer should never have to guess what the compiler will do, or vice-versa.
+* No ambiguity. The programmer should never have to guess what the compiler will do, or vice-versa.
 
 * Document required complexity. Not all language features have to be trivial to understand, but complex features must have full explanations in the docs to be allowed in the language.
 
@@ -44,6 +44,6 @@
 
 * The standard library should be implemented in Pony.
 
-* Must be interoperable with other languages, but this may require a shim layer if non primitive types are used.
+* Interoperability. Must be interoperable with other languages, but this may require a shim layer if non primitive types are used.
 
-* Use of 3rd party Pony libraries should be as easy as possible, with no surprises. This includes writing and distributing libraries and using multiple versions of a library in a single program.
+* Avoid library pain. Use of 3rd party Pony libraries should be as easy as possible, with no surprises. This includes writing and distributing libraries and using multiple versions of a library in a single program.
