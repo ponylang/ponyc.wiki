@@ -1,3 +1,5 @@
+# Get Stuff Done
+
 In the spirit of [Richard Gabriel](http://www.jwz.org/doc/worse-is-better.html), the Pony philosophy is neither "the-right-thing" nor "worse-is-better". It is "get-stuff-done".
 
 * Correctness. Incorrectness is simply not allowed. _It's pointless to try to get stuff done if you can't guarantee the result is correct._
@@ -11,6 +13,12 @@ In the spirit of [Richard Gabriel](http://www.jwz.org/doc/worse-is-better.html),
 * Completeness. It's nice to cover as many things as possible, but completeness can be sacrificed for anything else. _It's better to get some stuff done now than wait until everything can get done later._
 
 The "get-stuff-done" approach has the same attitude towards correctness and simplicity as "the-right-thing", but the same attitude towards consistency and completeness as "worse-is-better". It also adds performance as a new principle, treating it as the second most important thing (after correctness).
+
+# Guiding Principles
+
+Throughout the design and development of the language the following principles should be adhered to.
+
+* Use the get-stuff-done approach.
 
 * Simple grammar. Language must be trivial to parse for both humans and computers.
 
