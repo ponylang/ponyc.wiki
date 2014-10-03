@@ -6,7 +6,7 @@
 
 **Compound type**: A type combining multiple other types, ie union, intersection and tuple. Opposite of a single type.
 
-**Concrete type**: An actor, class or data type.
+**Concrete type**: An actor, class or primitive.
 
 **Curly brackets**: { }. Synonymous with braces.
 
@@ -14,9 +14,9 @@
 
 **Default method body**: Method body defined in a trait and optionally used by concrete types.
 
-**Entity**: Top level definition within a file, ie alias, trait, actor, class, data type.
+**Entity**: Top level definition within a file, ie alias, trait, actor, class, primitive.
 
-**Explicit type**: An actor, class or data type.
+**Explicit type**: An actor, class or primitive.
 
 **Member**: Method or field.
 
@@ -30,8 +30,8 @@
 
 **Round brackets**: ( ). Synonymous with parentheses.
 
-**Single type**: Any type which is not defined as a collection of other types. Actors, classes, data types, traits and structural types are all single types. Opposite of a compound type.
+**Single type**: Any type which is not defined as a collection of other types. Actors, classes, primitives, traits and structural types are all single types. Opposite of a compound type.
 
 **Square brackets**: [ ]
 
-**Trait clash**: A trait clashes with another type if it contains a method with the same name, but incompatible signature as a method in the other type. A clashing trait is incompatible with the other type. Traits can clash with actors, classes, data types, intersections, structural types and other traits.
+**Trait clash**: A trait clashes with another type if it contains a method with the same name, but incompatible signature as a method in the other type. A clashing trait is incompatible with the other type. Traits can clash with actors, classes, primitives, intersections, structural types and other traits.
