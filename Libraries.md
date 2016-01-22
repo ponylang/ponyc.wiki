@@ -6,7 +6,6 @@
 # Tools
 
 * [pyros2097/pony-embed](https://github.com/pyros2097/pony-embed) embed resource files into binaries
-* [jemc/eo](https://github.com/jemc/eo) Package tool, client + server
 
 # Apps
 
@@ -19,11 +18,9 @@
 * [jtfmumm/pony-functional-data](https://github.com/jtfmumm/pony-functional-data)
 * [murgatroid99/pony-http2](https://github.com/murgatroid99/pony-http2)
 * [jemc/pony-inspect](https://github.com/jemc/pony-inspect) dump as string
-* [jemc/pony-pegasus](https://github.com/jemc/pony-pegasus) PEG parsing library
 * [mfornos/pony-pso](https://github.com/mfornos/pony-pso) particle swarm optimization library
 * [jemc/pony-sodium](https://github.com/jemc/pony-sodium)
 * [jemc/pony-stable](https://github.com/jemc/pony-stable)
-* [jemc/pony-unsafe](https://github.com/jemc/pony-unsafe)
 * [jemc/pony-zmq](https://github.com/jemc/pony-zmq)
 
 # Sample Apps + Samples
