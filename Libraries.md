@@ -21,6 +21,7 @@
 * [mfornos/pony-pso](https://github.com/mfornos/pony-pso) particle swarm optimization library
 * [jemc/pony-sodium](https://github.com/jemc/pony-sodium)
 * [jemc/pony-stable](https://github.com/jemc/pony-stable)
+* [nlalevee/pony-yaml] (https://githubcom/nlalevee/pony-yaml) _WIP_
 * [jemc/pony-zmq](https://github.com/jemc/pony-zmq)
 
 # Sample Apps + Samples
