@@ -3,15 +3,6 @@
 * [CausalityLtd/ponyc](https://github.com/CausalityLtd/ponyc)
 * [CausalityLtd/pony-tutorial](https://github.com/CausalityLtd/pony-tutorial)
 
-# Tools
-
-* [pyros2097/pony-embed](https://github.com/pyros2097/pony-embed) embed resource files into binaries
-
-# Apps
-
-* [pyros2097/pony-app](https://github.com/pyros2097/pony-app) App framework using OpenGL and OpenAL
-* [wmiller848/smoketun](https://github.com/wmiller848/smoketun) Routing IP/TCP/UDP Tunel & Protocol Muxer for application discovery
-
 # Libraries
 
 * [jemc/pony-capnp](https://github.com/jemc/pony-capnp)
@@ -23,6 +14,15 @@
 * [jemc/pony-stable](https://github.com/jemc/pony-stable)
 * [nlalevee/pony-yaml] (https://githubcom/nlalevee/pony-yaml) _wip_
 * [jemc/pony-zmq](https://github.com/jemc/pony-zmq)
+
+# Tools
+
+* [pyros2097/pony-embed](https://github.com/pyros2097/pony-embed) embed resource files into binaries
+
+# Apps
+
+* [pyros2097/pony-app](https://github.com/pyros2097/pony-app) App framework using OpenGL and OpenAL
+* [wmiller848/smoketun](https://github.com/wmiller848/smoketun) Routing IP/TCP/UDP Tunel & Protocol Muxer for application discovery
 
 # Sample Apps + Samples
 
