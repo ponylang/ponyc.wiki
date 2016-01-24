@@ -9,10 +9,11 @@
 * [jtfmumm/pony-functional-data](https://github.com/jtfmumm/pony-functional-data)
 * [murgatroid99/pony-http2](https://github.com/murgatroid99/pony-http2)
 * [jemc/pony-inspect](https://github.com/jemc/pony-inspect) dump as string
+* [jemc/pony-pegasus](https://github.com/jemc/pony-pegasus) PEG parser (_broken with master_)
 * [mfornos/pony-pso](https://github.com/mfornos/pony-pso) particle swarm optimization library
 * [jemc/pony-sodium](https://github.com/jemc/pony-sodium)
 * [jemc/pony-stable](https://github.com/jemc/pony-stable)
-* [nlalevee/pony-yaml] (https://githubcom/nlalevee/pony-yaml) _wip_
+* [nlalevee/pony-yaml] (https://githubcom/nlalevee/pony-yaml)
 * [jemc/pony-zmq](https://github.com/jemc/pony-zmq)
 
 # Tools
