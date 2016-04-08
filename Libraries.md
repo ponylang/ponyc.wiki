@@ -34,6 +34,7 @@
 * [matsu-chara/pony-net-example](https://github.com/matsu-chara/pony-net-example)
 * [matsu-chara/pony-pubsub](https://github.com/matsu-chara/pony-pubsub)
 * [exercism/xpony](https://github.com/exercism/xpony)
+* [sabela/pony-restful-client](https://github.com/sabela/pony-restful-client)
 
 # Misc & Documentation
 
