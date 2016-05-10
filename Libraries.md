@@ -1,7 +1,7 @@
 # Compiler & Tutorial
 
-* [CausalityLtd/ponyc](https://github.com/CausalityLtd/ponyc)
-* [CausalityLtd/pony-tutorial](https://github.com/CausalityLtd/pony-tutorial)
+* [ponylang/ponyc](https://github.com/ponylang/ponyc)
+* [ponylang/pony-tutorial](https://github.com/ponylang/pony-tutorial)
 
 # Libraries
 
