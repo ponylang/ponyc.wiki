@@ -1,0 +1,1 @@
+Following the example of [PureScript](https://github.com/purescript/purescript/wiki/Wikipedia-Page-Proposal), let us users draft a Wikipedia page.
