@@ -15,6 +15,7 @@
 * [jemc/pony-stable](https://github.com/jemc/pony-stable)
 * [nlalevee/pony-yaml] (https://github.com/nlalevee/pony-yaml)
 * [jemc/pony-zmq](https://github.com/jemc/pony-zmq)
+* [theodus/jennet](https://github.com/theodus/jennet) HTTP web framework
 
 # Tools
 
