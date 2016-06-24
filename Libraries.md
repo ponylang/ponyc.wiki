@@ -13,6 +13,7 @@
 * [mfornos/pony-pso](https://github.com/mfornos/pony-pso) particle swarm optimization library
 * [jemc/pony-sodium](https://github.com/jemc/pony-sodium)
 * [jemc/pony-stable](https://github.com/jemc/pony-stable)
+* [theodus/pony-stats](https://github.com/theodus/pony-stats)
 * [nlalevee/pony-yaml] (https://github.com/nlalevee/pony-yaml)
 * [jemc/pony-zmq](https://github.com/jemc/pony-zmq)
 * [theodus/jennet](https://github.com/theodus/jennet) HTTP web framework
