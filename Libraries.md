@@ -16,7 +16,6 @@
 * [theodus/pony-stats](https://github.com/theodus/pony-stats)
 * [nlalevee/pony-yaml] (https://github.com/nlalevee/pony-yaml)
 * [jemc/pony-zmq](https://github.com/jemc/pony-zmq)
-* [theodus/jennet](https://github.com/theodus/jennet) HTTP web framework
 
 # Tools
 
