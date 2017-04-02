@@ -46,9 +46,5 @@
 * [rrees/project-euler-workspace](https://github.com/rrees/project-euler-workspace)
 * [jemc/slides-pony](https://github.com/jemc/slides-pony)
 
-# Empty
-
-* [meshuga/conway-pony](https://github.com/meshuga/conway-pony)
-* [rrees/pony-playground](https://github.com/rrees/pony-playground)
 
 You can [search github](https://github.com/search?q=language%3APony&type=Repositories) via language=Pony for more pony libraries.
