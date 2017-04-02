@@ -25,6 +25,8 @@
 
 * [pyros2097/pony-app](https://github.com/pyros2097/pony-app) App framework using OpenGL and OpenAL
 * [wmiller848/smoketun](https://github.com/wmiller848/smoketun) Routing IP/TCP/UDP Tunel & Protocol Muxer for application discovery
+* [jtfmumm/acolyte](https://github.com/jtfmumm/acolyte) Terminal game on OSX
+* [shepheb/ponyboy](https://github.com/shepheb/ponyboy) Gameboy emulator written in Pony, to run in SDL
 
 # Sample Apps + Samples
 
