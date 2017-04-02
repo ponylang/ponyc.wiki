@@ -5,6 +5,7 @@
 
 # Libraries
 
+* [jemc/pony-ast](https://github.com/jemc/pony-ast)
 * [jemc/pony-capnp](https://github.com/jemc/pony-capnp)
 * [jtfmumm/pony-functional-data](https://github.com/jtfmumm/pony-functional-data)
 * [murgatroid99/pony-http2](https://github.com/murgatroid99/pony-http2)
@@ -14,7 +15,7 @@
 * [jemc/pony-sodium](https://github.com/jemc/pony-sodium)
 * [jemc/pony-stable](https://github.com/jemc/pony-stable)
 * [theodus/pony-stats](https://github.com/theodus/pony-stats)
-* [nlalevee/pony-yaml] (https://github.com/nlalevee/pony-yaml)
+* [nlalevee/pony-yaml](https://github.com/nlalevee/pony-yaml)
 * [jemc/pony-zmq](https://github.com/jemc/pony-zmq)
 
 # Tools
