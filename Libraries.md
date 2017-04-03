@@ -5,12 +5,12 @@
 
 # Libraries
 
-* [sylvanc/peg](https://github.com/sylvanc/peg)
 * [jemc/pony-ast](https://github.com/jemc/pony-ast)
 * [jemc/pony-capnp](https://github.com/jemc/pony-capnp)
 * [jtfmumm/pony-functional-data](https://github.com/jtfmumm/pony-functional-data)
 * [murgatroid99/pony-http2](https://github.com/murgatroid99/pony-http2)
 * [jemc/pony-inspect](https://github.com/jemc/pony-inspect) dump as string
+* [sylvanc/peg](https://github.com/sylvanc/peg)
 * [jemc/pony-pegasus](https://github.com/jemc/pony-pegasus) PEG parser (_broken with master_)
 * [mfornos/pony-pso](https://github.com/mfornos/pony-pso) particle swarm optimization library
 * [jemc/pony-sodium](https://github.com/jemc/pony-sodium)
