@@ -5,6 +5,7 @@
 
 # Libraries
 
+* [sylvanc/peg](https://github.com/sylvanc/peg)
 * [jemc/pony-ast](https://github.com/jemc/pony-ast)
 * [jemc/pony-capnp](https://github.com/jemc/pony-capnp)
 * [jtfmumm/pony-functional-data](https://github.com/jtfmumm/pony-functional-data)
