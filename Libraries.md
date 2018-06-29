@@ -16,6 +16,7 @@
 * [jemc/pony-sodium](https://github.com/jemc/pony-sodium)
 * [jemc/pony-stable](https://github.com/jemc/pony-stable)
 * [theodus/pony-stats](https://github.com/theodus/pony-stats)
+* [BrianOtto/pony-win32](https://github.com/BrianOtto/pony-win32)
 * [nlalevee/pony-yaml](https://github.com/nlalevee/pony-yaml)
 * [jemc/pony-zmq](https://github.com/jemc/pony-zmq)
 
